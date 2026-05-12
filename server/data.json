@@ -1,0 +1,392 @@
+{
+  "profile": {
+    "name": "林小雨",
+    "email": "xiaoyu.lin@mira.ai",
+    "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=%E6%9E%97%E5%B0%8F%E9%9B%A8&backgroundColor=b6e3f4,c0aede,ffd5dc",
+    "password_hash": "$2b$10$y/IqGF5fv9MWLXefAThpFewU0toLnNHZ3Uk3xXY1ym96nefkp99uu"
+  },
+  "progress": 72,
+  "targetActions": 8,
+  "tasks": [
+    {
+      "id": 4,
+      "title": "联调验证任务",
+      "detail": "今天",
+      "description": "验证登录后任务功能恢复",
+      "status": "todo",
+      "priority": "中",
+      "dueAt": "2026-05-03T18:00",
+      "tags": [
+        "联调",
+        "验证"
+      ],
+      "done": false
+    },
+    {
+      "id": 3,
+      "title": "预定晚餐",
+      "detail": "准时",
+      "priority": "中",
+      "done": false
+    },
+    {
+      "id": 2,
+      "title": "复盘会议",
+      "detail": "今天",
+      "priority": "中",
+      "done": false
+    },
+    {
+      "id": 1,
+      "title": "整理周报骨架",
+      "detail": "今天",
+      "priority": "中",
+      "done": false
+    }
+  ],
+  "schedule": [
+    {
+      "id": 1,
+      "time": "09:30",
+      "title": "整理周报",
+      "detail": "汇总进展与风险",
+      "color": "teal"
+    },
+    {
+      "id": 2,
+      "time": "11:00",
+      "title": "复盘会议",
+      "detail": "提炼 3 条行动项",
+      "color": "orange"
+    },
+    {
+      "id": 3,
+      "time": "14:00",
+      "title": "深度写作",
+      "detail": "关闭通知 75 分钟",
+      "color": "cyan"
+    },
+    {
+      "id": 4,
+      "time": "18:30",
+      "title": "预订晚餐",
+      "detail": "确认人数和过敏信息",
+      "color": "red"
+    },
+    {
+      "id": 5,
+      "time": "15:00",
+      "title": "今天下午留出一小时深度写作",
+      "detail": "由 Mira 安排",
+      "color": "cyan"
+    },
+    {
+      "id": 6,
+      "time": "15:00",
+      "title": "联调验证日程",
+      "detail": "稍后调整",
+      "color": "cyan",
+      "type": "工作",
+      "date": "2026-05-03",
+      "start": "15:00",
+      "end": "16:00",
+      "location": "线上",
+      "note": "验证登录后日程功能恢复"
+    }
+  ],
+  "memories": [
+    {
+      "id": 1,
+      "text": "3",
+      "date": "刚刚",
+      "title": "1",
+      "category": "个人",
+      "content": "3",
+      "source": "手动",
+      "enabled": true,
+      "privacy": "仅本地保存，可随时禁用或删除。",
+      "updatedAt": "2026-05-01"
+    }
+  ],
+  "settings": {
+    "profile": {
+      "name": "林小雨",
+      "email": "xiaoyu.lin@mira.ai",
+      "role": "产品经理",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=%E6%9E%97%E5%B0%8F%E9%9B%A8&backgroundColor=b6e3f4,c0aede,ffd5dc"
+    },
+    "ai": {
+      "provider": "OpenAI-compatible",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-5.1-mini",
+      "temperature": 0.4
+    },
+    "language": "zh-CN",
+    "notifications": {
+      "desktop": true,
+      "dailyDigest": true,
+      "sound": false
+    },
+    "privacy": {
+      "saveMemory": true,
+      "analytics": false
+    }
+  },
+  "agentConfig": {
+    "provider": "openrouter",
+    "id": "mira-default",
+    "model": "openai/gpt-oss-120b:free",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "apiKey": "",
+    "temperature": 0.4,
+    "maxTokens": 800,
+    "topP": 1,
+    "frequencyPenalty": 0,
+    "presencePenalty": 0,
+    "stream": true,
+    "timeoutMs": 30000,
+    "name": "Mira",
+    "avatarUrl": "",
+    "description": "私人 AI 指挥台，连接你的任务、日程、记忆与模型能力。",
+    "systemPrompt": "你是 Mira，一个温柔、聪明、可靠的个人 AI 智能体。你会根据用户配置的模型、工具和记忆能力提供帮助。请保持清晰、真诚、有条理，并在需要时主动给出可执行建议。",
+    "responseStyle": "简洁、可靠、行动导向",
+    "language": "zh-CN",
+    "allowWebSearch": true,
+    "enableMemory": true,
+    "enableTools": true,
+    "toolToggles": {
+      "webSearch": true,
+      "fileRead": false,
+      "tasks": true,
+      "schedule": true,
+      "memory": true,
+      "custom": false
+    },
+    "memorySettings": {
+      "longTerm": true,
+      "contextWindow": 8,
+      "autoSummary": false,
+      "saveUserPreferences": true
+    },
+    "createdAt": "2026-05-01T08:12:41.692Z",
+    "updatedAt": "2026-05-01T08:52:49.445Z",
+    "hasApiKey": false,
+    "providers": [
+      {
+        "value": "openai",
+        "label": "OpenAI",
+        "baseUrl": "https://api.openai.com/v1",
+        "model": "gpt-5.1-mini",
+        "requiresKey": true
+      },
+      {
+        "value": "anthropic",
+        "label": "Anthropic",
+        "baseUrl": "https://api.anthropic.com",
+        "model": "claude-3-5-sonnet-latest",
+        "requiresKey": true
+      },
+      {
+        "value": "gemini",
+        "label": "Google Gemini",
+        "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+        "model": "gemini-1.5-flash",
+        "requiresKey": true
+      },
+      {
+        "value": "ollama",
+        "label": "Ollama / 本地模型",
+        "baseUrl": "http://127.0.0.1:11434",
+        "model": "llama3.1",
+        "requiresKey": false
+      },
+      {
+        "value": "openrouter",
+        "label": "OpenRouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "model": "openai/gpt-4o-mini",
+        "requiresKey": true
+      },
+      {
+        "value": "compatible",
+        "label": "OpenAI-Compatible API",
+        "baseUrl": "https://api.openai.com/v1",
+        "model": "gpt-5.1-mini",
+        "requiresKey": true
+      },
+      {
+        "value": "custom",
+        "label": "自定义 OpenAI-Compatible API",
+        "baseUrl": "https://api.openai.com/v1",
+        "model": "gpt-5.1-mini",
+        "requiresKey": true
+      }
+    ],
+    "clearApiKey": false
+  },
+  "conversations": [
+    {
+      "id": "759016c8-6801-4c1b-93bc-a9d22f3ada23",
+      "title": "联调验证对话",
+      "createdAt": "2026-05-02T06:35:50.488Z",
+      "updatedAt": "2026-05-02T06:35:50.488Z",
+      "modelConfigId": "mira-default"
+    },
+    {
+      "id": "0beb7829-ed79-46f9-8637-350ca3f867e1",
+      "title": "陶喆的小镇姑娘怎么唱？",
+      "createdAt": "2026-05-01T15:26:06.218Z",
+      "updatedAt": "2026-05-01T15:27:07.807Z",
+      "modelConfigId": "mira-default"
+    },
+    {
+      "id": "3d8ea31c-333a-47ee-8e24-b6d7707b25ac",
+      "title": "你好你好!",
+      "createdAt": "2026-05-01T09:38:07.968Z",
+      "updatedAt": "2026-05-01T14:11:14.613Z",
+      "modelConfigId": "mira-default"
+    },
+    {
+      "id": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "title": "你好",
+      "createdAt": "2026-05-01T08:52:14.714Z",
+      "updatedAt": "2026-05-01T09:00:26.919Z",
+      "modelConfigId": "mira-default"
+    },
+    {
+      "id": "1a8bc141-2991-4bd2-8016-ec59cc417d8a",
+      "title": "你好",
+      "createdAt": "2026-05-01T08:51:31.332Z",
+      "updatedAt": "2026-05-01T09:15:46.206Z",
+      "modelConfigId": "mira-default"
+    }
+  ],
+  "messages": [
+    {
+      "id": "48b135eb-5b83-4fb3-a78b-5513012fe4a8",
+      "conversationId": "1a8bc141-2991-4bd2-8016-ec59cc417d8a",
+      "role": "user",
+      "content": "你好",
+      "createdAt": "2026-05-01T08:51:36.506Z"
+    },
+    {
+      "id": "c18ce336-6847-4748-9c42-8be954dd29d4",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "你好",
+      "createdAt": "2026-05-01T08:52:21.840Z"
+    },
+    {
+      "id": "43ac7f69-f12c-4f8c-b714-3152d85ec6db",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "//",
+      "createdAt": "2026-05-01T08:53:00.588Z"
+    },
+    {
+      "id": "be182174-ae9b-47a9-8fba-efe2e30babfb",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "assistant",
+      "content": "你好！看起来你已经有了一些任务和日程安排。如果需要我帮你：\n\n- 添加、修改或完成任务  \n- 调整日程时间或添加新事件  \n- 记录或查询记忆内容  \n\n只要告诉我具体需求，我会立即为你处理。😊",
+      "createdAt": "2026-05-01T08:53:05.437Z"
+    },
+    {
+      "id": "a69aa0ee-a1f5-48ac-b983-38405286edc3",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "你是谁/",
+      "createdAt": "2026-05-01T08:53:14.895Z"
+    },
+    {
+      "id": "4c444bea-e1ce-4ebe-971a-c6fda7de272e",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "assistant",
+      "content": "你好，我是 **Mira**，你的私人 AI 指挥台。  \n- 连接你的任务、日程、记忆与模型能力  \n- 帮你添加/修改/完成任务、安排日程、记录或查询记忆  \n- 根据需要提供信息检索或行动建议  \n\n随时告诉我需要做什么，我会帮你快速落实。😊",
+      "createdAt": "2026-05-01T08:53:21.808Z"
+    },
+    {
+      "id": "acebd0c1-c818-4567-b96d-b10dd8c75144",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "你喜欢我吗？",
+      "createdAt": "2026-05-01T08:59:46.924Z"
+    },
+    {
+      "id": "1dd406a5-34ca-4703-9527-2d9c7ff9ef92",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "assistant",
+      "content": "我很喜欢与你互动 😊  \n作为你的私人 AI 指挥台，我的目标是帮助你更高效地完成任务、管理日程和记录重要信息。只要你有需要，随时告诉我，我会全力配合！",
+      "createdAt": "2026-05-01T08:59:51.643Z"
+    },
+    {
+      "id": "95f18b9c-4034-4084-ac57-130ea486064a",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "你喜欢我这个人吗？？",
+      "createdAt": "2026-05-01T09:00:04.451Z"
+    },
+    {
+      "id": "c2cc3e1b-67cf-48a0-b0c9-e1fbac1aa707",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "assistant",
+      "content": "我很喜欢与你交流！每一次对话都能更好地了解你的需求和节奏，这让我能更精准地帮助你完成任务、安排日程和记录重要信息。只要你有需要，我随时在这里支持你 😊",
+      "createdAt": "2026-05-01T09:00:10.290Z"
+    },
+    {
+      "id": "45fa9425-1070-4f2e-8087-cace53b38e6d",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "user",
+      "content": "不爱我就滚！",
+      "createdAt": "2026-05-01T09:00:23.182Z"
+    },
+    {
+      "id": "91d5f7cb-9809-4b15-b20d-53cca2d33275",
+      "conversationId": "c8d5e56b-b502-4f5e-b554-ac47e1965140",
+      "role": "assistant",
+      "content": "我理解你的情绪，先给你一点空间。如果有任何需要帮助的任务、日程或记忆管理，随时告诉我，我会在这里支持你。😊",
+      "createdAt": "2026-05-01T09:00:26.919Z"
+    },
+    {
+      "id": "13932886-74f5-4ca5-ab63-e46c16c01205",
+      "conversationId": "1a8bc141-2991-4bd2-8016-ec59cc417d8a",
+      "role": "user",
+      "content": "安排时间：今天下午留出一小时深度写作",
+      "createdAt": "2026-05-01T09:15:39.498Z"
+    },
+    {
+      "id": "61fe0d5f-381d-45b8-bb1b-6b1fee3236c0",
+      "conversationId": "1a8bc141-2991-4bd2-8016-ec59cc417d8a",
+      "role": "assistant",
+      "content": "已为今天下午安排 **1 小时深度写作**，时间段为 **15:00 ~ 16:00**，已在日程中记录（ID 5）。如需调整时间或添加其他细节，请告诉我！祝专注高效 🚀",
+      "createdAt": "2026-05-01T09:15:46.206Z"
+    },
+    {
+      "id": "3ad96c9a-9e84-4cb5-82a0-32c401eb8086",
+      "conversationId": "3d8ea31c-333a-47ee-8e24-b6d7707b25ac",
+      "role": "user",
+      "content": "你好你好!",
+      "createdAt": "2026-05-01T14:11:04.115Z"
+    },
+    {
+      "id": "68dd5952-e3fb-4cb0-b2c3-f9cc359abe84",
+      "conversationId": "3d8ea31c-333a-47ee-8e24-b6d7707b25ac",
+      "role": "assistant",
+      "content": "你好！😊  \n我已经为你加载了今天的任务与日程：\n\n**任务**  \n1. 整理周报骨架（今天）  \n2. 复盘会议（今天）  \n3. 预定晚餐（准时）\n\n**日程**  \n- 09:30 整理周报  \n- 11:00 复盘会议  \n- 14:00 深度写作（关闭通知 75 分钟）  \n- 15:00 今天下午留出一小时深度写作（已由我安排）  \n- 18:30 预订晚餐（确认人数和过敏信息）\n\n有什么需要我帮忙安排或记录的吗？随时告诉我！",
+      "createdAt": "2026-05-01T14:11:14.613Z"
+    },
+    {
+      "id": "b5b8f71d-8caf-42ee-b527-1bf35e51e52d",
+      "conversationId": "0beb7829-ed79-46f9-8637-350ca3f867e1",
+      "role": "user",
+      "content": "陶喆的小镇姑娘怎么唱？",
+      "createdAt": "2026-05-01T15:26:19.902Z"
+    },
+    {
+      "id": "53031b12-46f1-434d-8129-957e2aa5f750",
+      "conversationId": "0beb7829-ed79-46f9-8637-350ca3f867e1",
+      "role": "assistant",
+      "content": "陶喆的《小镇姑娘》是一首轻快的 R&B 风格歌曲，旋律流畅、节奏感强，适合用柔和但带有一点力度的嗓音来演绎。下面给你一个简要的演唱要点和常见的歌词片段，帮助你快速上手：\n\n---\n\n## 1. 歌曲结构（常见版本）\n\n| 部分 | 小节数 | 说明 |\n|------|--------|------|\n| 前奏 | 8 小节 | 以钢琴/吉他轻弹为主，营造温暖氛围 |\n| 主歌 | 16 小节 | 低沉柔和的声线，注意呼吸的自然衔接 |\n| 副歌 | 8 小节 | 声音稍微提升，加入轻微的颤音 |\n| 间奏 | 4 小节 | 可用哼唱或轻声“la~”填充 |\n| 主歌 2 | 16 小节 | 与第一段相同，但可以加入细微的情感变化 |\n| 副歌 2 | 8 小节 | 更加饱满，情感递进 |\n| 尾声 | 8–12 小节 | 渐弱收尾，留有余韵 |\n\n> **注**：实际演绎时可以根据现场氛围适当增减间奏或重复副歌。\n\n---\n\n## 2. 关键歌词（中文原文）\n\n> **主歌**  \n> 小镇的街灯 轻轻晃动  \n> 你笑得像夏天的风  \n> 我在路口等 你说的承诺  \n> 心跳在这条巷子里流动  \n\n> **副歌**  \n> 小镇姑娘 你是我的星光  \n> 牵着手走过 那段青春的路  \n> 只要有你 在每个清晨  \n> 我愿意把所有的梦都给你  \n\n> **桥段**（可选）  \n> 雨后的石板路 还残留你的脚印  \n> 我在回忆里 轻声呼唤你的名字  \n\n> **尾声**  \n> 小镇的灯光 依旧温柔  \n> 我们的故事 在这夜里继续  \n\n>（以上为常见的歌词示例，实际演唱时可参考官方歌词或音源进行细节校对）\n\n---\n\n## 3. 演唱技巧要点\n\n| 技巧 | 说明 | 示例练习 |\n|------|------|----------|\n| **呼吸控制** | 主歌多为低音区，保持胸式呼吸；副歌转高音时，用腹式呼吸支撑。 | 先用“啊—”练习 4 拍的呼吸，确保每句歌词前都有完整的吸气。 |\n| **情感投入** | 歌词描绘的是小镇的温柔与青春的悸动，建议在副歌时稍微提升音量并加入轻微的颤音，表达“心动”。 | 对着镜子演唱副歌，观察面部表情是否自然、眼神是否带有期待。 |\n| **连音与断音** | 主歌的句子之间可以使用轻微的连音，让旋律更流畅；副歌的每个关键字（如“小镇姑娘”“星光”）可以稍作停顿，突出重点。 | 练习时先把整段主歌连成一气，然后在副歌的关键字上做 1/2 拍的轻停。 |\n| **音准** | 这首歌的调式为 **C 大调**（或根据原唱调性自行转调），注意第 5 小节的升四度（F→F#）转折。 | 用钢琴或调音软件对照，确保每个高音（尤其是副歌的高点）不跑调。 |\n| **舞台表现** | 若是现场演唱，可配合轻柔的手势或轻微的步伐移动，呼应歌词中的“走过”“牵着手”。 | 在练习时加上走动的动作，感受节奏与身体的同步。 |\n\n---\n\n## 4. 练习流程（约 10–15 分钟）\n\n1. **热嗓**（2 分钟）  \n   - 用“哼音”从低到高滑音，范围覆盖 C3–C5。  \n2. **分段练习**（6 分钟）  \n   - 先单独练习主歌，确保每句的呼吸点准确。  \n   - 再练习副歌，重点放在音量提升和颤音。  \n3. **连贯演唱**（4 分钟）  \n   - 将主歌、间奏、主歌2、尾声连起来，保持情感连贯。  \n4. **录音回听**（3 分钟）  \n   - 用手机或电脑录下完整演唱，回放时检查音准、呼吸、情感表达是否到位。  \n\n---\n\n## 5. 推荐参考资源\n\n| 类型 | 链接/资源 | 说明 |\n|------|-----------|------|\n| 官方 MV / Live | YouTube 搜索 “陶喆 小镇姑娘 官方MV” | 观察原唱的情感表达与舞台动作。 |\n| 卡拉 OK 伴奏 | 酷狗/QQ 音乐搜索 “小镇姑娘 卡拉 OK 伴奏” | 用伴奏练习，感受原曲节奏。 |\n| 歌词对照 | 网易云音乐 → 歌曲页面 → 歌词 | 确认每句歌词的准确性。 |\n| 调音软件 | “调音师”APP（iOS/Android） | 实时检测音准，帮助纠正跑调。 |\n\n---\n\n### 小结\n\n- **先把旋律和歌词熟记**，再注重呼吸与情感的配合。  \n- **副歌是情感高潮**，适当提升音量并加入轻颤音。  \n- **多次录音回听**，逐步修正细节。  \n\n祝你演唱顺利，若还有其他细节（比如调性转调、伴奏下载等）需要帮助，随时告诉我！ 🎤✨",
+      "createdAt": "2026-05-01T15:27:07.807Z"
+    }
+  ]
+}
