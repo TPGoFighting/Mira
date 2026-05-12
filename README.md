@@ -1,4 +1,4 @@
-# Mira 个人 AI 助理高保真复刻
+# Mira 个人 AI 助理
 
 这是一个基于参考效果图实现的个人 AI 助理 Web App。项目包含 React 前端、Express API 服务、可选 OpenAI-compatible AI 接入、MediaWiki 搜索接口、真实头像资源和完整交互反馈。
 
